@@ -1,0 +1,138 @@
+body {
+    font-family: Arial, sans-serif;
+    /* background: linear-gradient(135deg, #636468, #7f7c83); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 10px;
+    background: url("bg.jpg")  ;
+}
+
+.todo-container {
+    background: #85808071;
+    padding: 80px;
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+h2 {
+    text-align: center;
+    color: #fff;
+    margin-bottom: 15px;
+}
+
+input{
+    padding: 20px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+button,
+select {
+    padding: 10px;
+    margin: 5px 0;
+    width: 100%;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #5a67d8;
+    transform: scale(1.05);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    background: #f9f9f9;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    transition: 0.3s;
+    animation: fadeIn 0.5s ease-in-out;
+    flex-wrap: wrap;
+}
+
+li:hover {
+    background: #f1f1f1;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.actions button {
+    margin-left: 5px;
+    padding: 5px 8px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.label {
+    background: #eee;
+    padding: 2px 6px;
+    border-radius: 5px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+.reminder {
+    color: red;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+#message {
+    text-align: center;
+    color: green;
+    font-weight: bold;
+    margin: 10px 0;
+    display: none;
+}
+
+@media (max-width: 500px) {
+    li {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .actions {
+        margin-top: 8px;
+    }
+}
